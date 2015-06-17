@@ -1,3 +1,3 @@
 Welcome to the p5Mobile wiki!
 
-Project schedule and updates
+[[Project Schedule and Progress|Schedule and Progress]]
