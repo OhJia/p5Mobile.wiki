@@ -1,5 +1,3 @@
-Welcome to the p5Mobile wiki!
-
 ## p5 Setup Workflow
 1. Add sketch.js and in index.html
 2. In sketch.js setup() add: var canvas = createCanvas(width, height); canvas.parent('p5Container');
