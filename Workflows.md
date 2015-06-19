@@ -6,7 +6,7 @@
 5. In index.html body add: <div id="p5Container"></div>
 
 ## Google Drive Hosting Workflow
-Steps from [Processing Mobile](http://pzp1997.github.io/Processing-Mobile/), with an extra step and minor changes to host a whole folder instead of a single file:
+Steps from [Processing Mobile](http://pzp1997.github.io/Processing-Mobile/), with some additional steps and minor changes to host a whole folder instead of a single file:
 1. In index.html: comment out the meta tag with _"Content-Security-Policy"_
 2. For any hrefs remove the protocol. Ex:  <script src="//cdnjs.cloudflare.com/ajax/libs/p5.js/0.4.5/p5.js"></script> _*Note that it's not specified with http://_
 3. Go to Google Drive.
