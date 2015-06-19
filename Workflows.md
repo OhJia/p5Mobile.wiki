@@ -5,6 +5,24 @@
 4. In index.html head add: <style> padding: 0; margin: 0; </style>
 5. In index.html body add: <div id="p5Container"></div>
 
+## Google Drive Hosting Workflow
+Steps from [Processing Mobile](http://pzp1997.github.io/Processing-Mobile/), with an extra step and minor changes to host a whole folder instead of a single file:
+1. In index.html: comment out the meta tag with _"Content-Security-Policy"_
+2. For any hrefs remove the protocol. Ex:  <script src="//cdnjs.cloudflare.com/ajax/libs/p5.js/0.4.5/p5.js"></script> _*Note that it's not specified with http://_
+3. Go to Google Drive.
+4. Click on the New button on the left.
+5. Click on Folder Upload from the dropdown menu and choose the file you saved in Step 4 of Making the HTML file.
+6. Wait for the upload to complete, then click on the Share link at the bottom right of the screen.
+7. Click Advanced in the bottom right corner of the sharing box.
+8. Click Change....
+9. Choose On - Public on the web and click Save.
+10. Before closing the sharing box, copy the document ID from the URL in the field below "Link to share". To do this, copy the entire link and paste it into the address bar, then copy the string of uppercase and lowercase letters and numbers between slashes in the URL. For example: "https://drive.google.com/folderview?id=0B-b-G54p4msufmNqcEZ1YTlfVjZvd0phdFgyeEFpaUZWU2pNWnNSSlRMamdnV2dVN2ZYeUU&usp=sharing".
+You can now access your sketch at www.googledrive.com/host/[doc id] where [doc id] is the document ID you copied in Step 10.
+9. Shortening the URL (Optional)
+Go to bitly.com
+Paste the URL from Step 10 of Hosting the HTML file.
+Copy and share the shortened URL with your friends!
+ 
 ## Mobile Browser Server Workflow 
 1. Set up server with connect
 2. Run server on desktop
