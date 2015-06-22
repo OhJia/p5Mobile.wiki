@@ -1,5 +1,12 @@
 ## Schedule/Progress
 06/11 - 06/26: explore and learn
+- mobile web examples
+  - touch events
+  - acceleration
+  - onDeviceMove
+- access camera from mobile browser
+- get geolocation data
+
 - examples: [mobile web](https://github.com/OhJia/p5MobileWebExamples) and cordova 
   x draw app: mouseX and touchX (mousePressed and touchstarted)
   - gyroscope
