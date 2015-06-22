@@ -6,6 +6,7 @@
   - onDeviceMove
 - access camera from mobile browser
 - get geolocation data
+- wireframe p5 mobile gallery
 
 - examples: [mobile web](https://github.com/OhJia/p5MobileWebExamples) and cordova 
   x draw app: mouseX and touchX (mousePressed and touchstarted)
