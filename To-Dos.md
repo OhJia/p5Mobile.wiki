@@ -6,6 +6,7 @@ allow code editing and running, optimized for mobile devices
 
 * find way to read from console when running in mobile browser
 * test p5 mobile events on mobile devices
+* function to access camera from mobile browser
 
 ##To dos for Cordova
 
