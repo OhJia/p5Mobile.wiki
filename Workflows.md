@@ -31,6 +31,11 @@ Copy and share the shortened URL with your friends!
 4. Connect phone to same WiFi network
 5. In the phone browser go to _desktop IP address:8080_
 
+## Local webserver and Localtunnel 
+Localtunnel allows you to manually setup a sharing tunnel to a local webserver, so that you can share and test your code on any device.
+1. Setup a local webserver. [Here](https://github.com/processing/p5.js/wiki/Local-server) are some simple tutorials. 
+2. Download and setup Localtunnel. Tutorial is on the [Localtunnel](http://localtunnel.me/) site.
+
 ## Cordova Workflow 
 1. Create new Cordova project
 ...
