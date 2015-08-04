@@ -1,4 +1,4 @@
-## Full Phonegap workflow
+# Full Phonegap workflow
 1. Install Phonegap (need NodeJS). In command line: <code>sudo npm install -g phonegap</code>
 2. Create new Phonegap app: <code>phonegap create app-name</code>
 3. Redirect to the new folder: <code>cd app-name</code>
