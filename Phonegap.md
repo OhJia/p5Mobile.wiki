@@ -3,7 +3,7 @@
 2. Create new Phonegap app: <code>phonegap create app-name</code>
 3. Redirect to the new folder: <code>cd app-name</code>
 
-### Run on iOS device
+### Run app on iOS device
 1. Download and install Xcode 7. Xcode 7 now allows you to install and run apps on iOS devices without an Apple developer account. https://developer.apple.com/xcode/
 2. In command line, open the Phonegap project folder, add iOS platform: <code>phonegap platform add ios</code>
 3. Prepare iOS: <code>phonegap prepare ios</code>
