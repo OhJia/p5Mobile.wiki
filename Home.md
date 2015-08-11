@@ -6,4 +6,6 @@ Welcome to the p5Mobile wiki!
 
 [[Phonegap|Phonegap]]
 
+[[p5 + jQuery Mobile|p5 + jQuery Mobile]]
+
 [[To Dos|To Dos]]
