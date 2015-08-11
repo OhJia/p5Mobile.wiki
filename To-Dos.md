@@ -1,16 +1,24 @@
 ##To dos for mobile browser
 
-* p5js.org mobile example gallery
-    - allow code editing and running, optimized for mobile devices
-    - full screen examples
-    - when can scroll, when cannot scroll
-    - disable zoom
-
-* find way to read from console when running in mobile browser
-* test p5 mobile events on mobile devices: touch events
-* function to access camera from mobile browser
-
-
-##To dos for Cordova
-
-* test p5 mobile events on mobile devices
+* **mobile gestures**
+* **mobile local server setup**
+* **mobile phonegap setup**
+* **installation setups: CDN (script?)**
+* **list of JS libraries and resources for mobile**
+* debugging and console log
+- share via sms
+- p5 app share via push notification
+- **phonegap examples with accessing native**
+* **examples:**
+  * existing p5 events
+  * p5 + gestures
+  * p5 + phonegap
+  * p5 + jQuery Mobile 
+  * p5 + p5.sound
+  * p5 + p5.play
+* performance testing: ipad, iphone, etc. 
+  - github issue 
+- camera streaming pixels
+- native ios app (swift) with camera access pixel
+* **p5 cookbook site**
+- demos****
