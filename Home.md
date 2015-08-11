@@ -8,4 +8,6 @@ Welcome to the p5Mobile wiki!
 
 [[p5 + jQuery Mobile|p5 + jQuery Mobile]]
 
+[[p5 + Hammer.js|p5 + Hammer.js]]
+
 [[To Dos|To Dos]]
