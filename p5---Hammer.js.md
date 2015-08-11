@@ -7,17 +7,18 @@ Need
 - hammer.js or hammer.min.js
 
 Adding Hammer event listeners into p5 sketch
-<code>
+
+```javascript
 function setup(){
   var myCan = createCanvas(windowWidth, windowHeight);
   var element = document.getElementById(myCan.elt);
   mc = new Hammer(element);
 
-  mc.on("press", function(e){
+  mc.on("press", function(e){ // add other Hammer event listeners here
     // something happens here
   }); 
 }
-</code>
+```
 
 Examples/Template
 - https://github.com/OhJia/p5MobileWebExamples/tree/master/p5HammerDoubleTap
