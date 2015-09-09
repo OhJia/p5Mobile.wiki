@@ -31,6 +31,17 @@ Copy and share the shortened URL with your friends!
 4. Connect phone to same WiFi network
 5. In the phone browser go to _desktop IP address:8080_
 
+## p5 IDE and Localtunnel 
+Let's draw a simple p5 sketch onto your mobile browser with the p5 IDE and LocalTunnel
+
+1. Create a new project in the p5 IDE and save if as p5Sketch
+2. In the index.html file, add this: 
+`<meta name="viewport" content="width=device-width, initial-scale=1" />`
+3. In the sketch.js file, add this:
+4. Hit run. Note the port number it's running on. 
+5. Open terminal and direct to the p5Sketch directory, and run `lt --port <port number>`
+6. Open the generated url in your mobile browser 
+
 ## Local webserver and Localtunnel 
 Localtunnel allows you to manually setup a sharing tunnel to a local webserver, so that you can share and test your code on any device.
 
